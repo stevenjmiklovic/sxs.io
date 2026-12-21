@@ -1,9 +1,8 @@
 <script lang="ts">
-	import type { FactoryNote } from '$lib/content/notes';
-	import { formatDate } from '$lib/utils/format';
+	import type { FactoryNote } from '#lib/content/notes';
+	import { formatDate } from '#lib/utils/format';
 
-	export let note: FactoryNote;
-	export let index: number = 0;
+	let { note, index = 0 }: { note: FactoryNote; index?: number } = $props();
 </script>
 
 <article class="note-card">

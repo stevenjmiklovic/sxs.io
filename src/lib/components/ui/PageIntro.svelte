@@ -1,7 +1,6 @@
 <script lang="ts">
-	export let eyebrow: string;
-	export let title: string;
-	export let description: string;
+	let { eyebrow, title, description }: { eyebrow: string; title: string; description: string } =
+		$props();
 </script>
 
 <header class="page-intro">

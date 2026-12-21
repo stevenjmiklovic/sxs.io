@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { factoryNotes, getFactoryNote } from '$lib/content/notes';
+import { factoryNotes, getFactoryNote } from '#lib/content/notes';
 
 export const prerender = true;
 

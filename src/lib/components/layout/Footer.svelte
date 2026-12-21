@@ -28,7 +28,7 @@
 		<div class="footer-ledger">
 			<p>Where the work originates</p>
 			<div>
-				{#each links as link}
+				{#each links as link, index (index)}
 					<a href={link.href} target="_blank" rel="noopener noreferrer">
 						{link.label} <span aria-hidden="true">↗</span>
 					</a>
@@ -38,9 +38,9 @@
 
 		<div class="footer-meta">
 			<span>© {year} sXs</span>
-			<span class="availability"
-				><i aria-hidden="true"></i> Building in public · remote / global</span
-			>
+			<span class="availability">
+				<i aria-hidden="true"></i> Building in public · remote / global
+			</span>
 		</div>
 	</div>
 </footer>

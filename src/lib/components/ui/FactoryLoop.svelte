@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { factoryStages } from '$lib/data/factory';
+	import { factoryStages } from '#lib/data/factory';
 
-	export let detailed: boolean = false;
+	let { detailed = false }: { detailed?: boolean } = $props();
 </script>
 
-<ol class:detailed class="factory-loop" aria-label="sXs factory production loop">
-	{#each factoryStages as stage, index}
+<ol class={['factory-loop', { detailed }]} aria-label="sXs factory production loop">
+	{#each factoryStages as stage, index (index)}
 		<li>
 			<div class="factory-loop__node">
 				<span>{String(index + 1).padStart(2, '0')}</span>

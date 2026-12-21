@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 
-	let scrolled = false;
-	let menuOpen = false;
+	let scrolled = $state(false);
+	let menuOpen = $state(false);
 
 	const nav = [
 		{ label: 'Products', href: '/products' },
@@ -26,11 +26,11 @@
 	}
 
 	function isActive(href: string) {
-		return $page.url.pathname === href || $page.url.pathname.startsWith(`${href}/`);
+		return page.url.pathname === href || page.url.pathname.startsWith(`${href}/`);
 	}
 </script>
 
-<header class="site-header" class:scrolled>
+<header class={['site-header', { scrolled }]}>
 	<div class="container site-header__inner">
 		<a href="/" class="site-header__logo" aria-label="sXs home" onclick={closeMenu}>
 			<span class="logo-mark">s×s</span>
@@ -38,12 +38,12 @@
 		</a>
 
 		<nav class="site-header__nav" aria-label="Main navigation">
-			{#each nav as { label, href }}
-				<a {href} class="nav-link" class:active={isActive(href)}>{label}</a>
+			{#each nav as { label, href } (href)}
+				<a {href} class={['nav-link', { active: isActive(href) }]}>{label}</a>
 			{/each}
 		</nav>
 
-		<a href="/work" class:active={isActive('/work')} class="header-cta">
+		<a href="/work" class={['header-cta', { active: isActive('/work') }]}>
 			Work with us <span aria-hidden="true">↗</span>
 		</a>
 
@@ -60,15 +60,14 @@
 
 	{#if menuOpen}
 		<nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation">
-			{#each nav as { label, href }}
-				<a {href} class:active={isActive(href)} class="mobile-nav__link" onclick={closeMenu}>
+			{#each nav as { label, href } (href)}
+				<a {href} class={['mobile-nav__link', { active: isActive(href) }]} onclick={closeMenu}>
 					{label}
 				</a>
 			{/each}
 			<a
 				href="/work"
-				class:active={isActive('/work')}
-				class="mobile-nav__link mobile-nav__link--accent"
+				class={['mobile-nav__link', 'mobile-nav__link--accent', { active: isActive('/work') }]}
 				onclick={closeMenu}
 			>
 				Work with us ↗

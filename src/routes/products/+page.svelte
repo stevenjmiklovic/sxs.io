@@ -1,9 +1,9 @@
 <script lang="ts">
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import PortfolioCard from '$lib/components/ui/PortfolioCard.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import StatusLabel from '$lib/components/ui/StatusLabel.svelte';
-	import { products } from '$lib/data/portfolio';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import PortfolioCard from '#lib/components/ui/PortfolioCard.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import StatusLabel from '#lib/components/ui/StatusLabel.svelte';
+	import { products } from '#lib/data/portfolio';
 
 	// Derived so the key can only ever describe states the index actually contains.
 	const statusesInUse = [...new Set(products.map((product) => product.status))];
@@ -29,14 +29,14 @@
 				<h2 id="product-index-title">{products.length} current systems</h2>
 			</div>
 			<div class="status-key" aria-label="Portfolio status key">
-				{#each statusesInUse as status}
+				{#each statusesInUse as status, index (index)}
 					<StatusLabel label={status} />
 				{/each}
 			</div>
 		</header>
 
 		<div class="portfolio-index">
-			{#each products as product, index}
+			{#each products as product, index (index)}
 				<PortfolioCard item={product} {index} />
 			{/each}
 		</div>

@@ -4,8 +4,6 @@ import svelte from 'eslint-plugin-svelte';
 import globals from 'globals';
 import ts from 'typescript-eslint';
 
-import svelteConfig from './svelte.config.js';
-
 export default [
 	{
 		ignores: ['.svelte-kit/**', 'build/**', 'dist/**', 'node_modules/**']
@@ -26,9 +24,14 @@ export default [
 		languageOptions: {
 			parserOptions: {
 				extraFileExtensions: ['.svelte'],
-				parser: ts.parser,
-				svelteConfig
+				parser: ts.parser
 			}
+		}
+	},
+	{
+		// The site is served from the domain root and never sets a base path, so links need no resolve().
+		rules: {
+			'svelte/no-navigation-without-resolve': 'off'
 		}
 	},
 	prettier,

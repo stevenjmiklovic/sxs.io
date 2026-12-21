@@ -1,6 +1,6 @@
 <script lang="ts">
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
 
 	const inquiryBody = encodeURIComponent(`Product or system in one sentence:
 
@@ -98,8 +98,8 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="modes-grid">
-			{#each modes as mode, index}
-				<article class:advisory={index === 3}>
+			{#each modes as mode, index (index)}
+				<article class={{ advisory: index === 3 }}>
 					<div class="mode-meta">
 						<span>{mode.number}</span>
 						<span>{mode.position}</span>
@@ -107,7 +107,7 @@ Relevant repository or brief:`);
 					<h3>{mode.name}</h3>
 					<p>{mode.description}</p>
 					<ul>
-						{#each mode.outputs as output}
+						{#each mode.outputs as output, index (index)}
 							<li>{output}</li>
 						{/each}
 					</ul>
@@ -124,7 +124,7 @@ Relevant repository or brief:`);
 			<h2 id="fit-title">A clear outcome. A real constraint. An accountable release.</h2>
 		</div>
 		<ol>
-			{#each fit as item, index}
+			{#each fit as item, index (index)}
 				<li><span>{String(index + 1).padStart(2, '0')}</span>{item}</li>
 			{/each}
 		</ol>
