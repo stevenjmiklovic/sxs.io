@@ -1,6 +1,6 @@
 ---
 slug: kanon
-title: 'Kanon: turning reusable agent context into factory infrastructure'
+title: 'Kanon: one source for agent context, adapted to each tool'
 summary: Kanon gives the factory a canonical source for skills, rules, workflows, agents, and prompts across multiple AI coding harnesses.
 publishedAt: '2026-07-24'
 type: Capability
@@ -26,7 +26,7 @@ useful workflow is copied into several repositories, adapted by hand, and allowe
 
 Kanon exists to make that knowledge factory infrastructure.
 
-## What shipped
+## The compiler and the catalog
 
 Kanon is the compiler and validation system inside Context Bazaar. Authors create a knowledge
 artifact once in a canonical format. Kanon parses it, validates its structure and security
@@ -42,7 +42,7 @@ The significant output is not the artifact count by itself. It is the production
 
 That path turns knowledge reuse into a system that can be built and checked.
 
-## Why it mattered
+## Why a canonical source matters
 
 The sXs factory depends on context that survives individual sessions and individual tools.
 Instructions kept only in a conversation are temporary. Instructions copied separately into each
@@ -55,7 +55,7 @@ outputs rather than editing every compiled form independently.
 This is what compounding looks like at the production layer: the next build inherits better context,
 and improvements can travel across the tools used to make it.
 
-## What was explicitly specified
+## The artifact format
 
 The canonical format distinguishes several artifact types, including skills, powers, rules,
 workflows, agents, prompts, templates, and reference packs. An artifact can contain a Markdown
@@ -78,7 +78,7 @@ Kanon’s public architecture decisions make additional boundaries visible:
 Those decisions are inspectable and versioned. Future work can challenge or supersede them without
 losing the history.
 
-## Where models contributed
+## Where models help
 
 Models can help author, review, transform, and evaluate knowledge artifacts. They can trace a
 workflow across source and compiled outputs, draft an adapter change, or identify inconsistencies
@@ -91,7 +91,7 @@ decision in software.
 This is a recurring sXs principle: use model judgment to accelerate work where interpretation helps,
 then capture stable decisions in deterministic infrastructure when repetition and trust matter.
 
-## How the result was verified
+## How it's checked
 
 Kanon exposes commands for building, validating, installing, publishing, browsing, and testing the
 catalog. The repository includes continuous integration, code coverage, security auditing, CodeQL,
@@ -109,7 +109,7 @@ Verification happens at several seams:
 The presence of a check does not guarantee the quality of every knowledge artifact. It does make the
 path from source to installed output available for systematic inspection.
 
-## What the factory retained
+## What carried over
 
 Kanon already demonstrates concrete reuse.
 

@@ -13,7 +13,7 @@
 		<div class="footer-brand">
 			<span class="footer-mark">s×s</span>
 			<div>
-				<p>Software that ships. A factory that compounds.</p>
+				<p>I build software. The useful parts stick around.</p>
 				<span>symbolic × subsymbolic</span>
 			</div>
 		</div>

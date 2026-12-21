@@ -17,7 +17,7 @@
 
 <PageIntro
 	eyebrow="Owned products"
-	title="The range is the evidence."
+	title="Different products, built the same way."
 	description="A keyboard-first writing environment in Rust. A federated text-world engine in Elixir. A research wiki that refuses to cite itself. Unrelated categories, one production system — and not one of them sells you a model."
 />
 
@@ -26,7 +26,7 @@
 		<header class="index-header">
 			<div>
 				<p>Product index</p>
-				<h2 id="product-index-title">{products.length} current systems</h2>
+				<h2 id="product-index-title">{products.length} products</h2>
 			</div>
 			<div class="status-key" aria-label="Portfolio status key">
 				{#each statusesInUse as status, index (index)}
@@ -46,9 +46,7 @@
 <section class="section product-principle">
 	<div class="container product-principle__inner">
 		<p>Product principle</p>
-		<blockquote>
-			AI is inside the production system. It does not have to be inside every product.
-		</blockquote>
+		<blockquote>AI can help build a product without being part of what ships.</blockquote>
 		<div>
 			<p>
 				No two of these share a language, a runtime, or a user. What they share is how they were

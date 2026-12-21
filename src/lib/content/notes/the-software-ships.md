@@ -1,6 +1,6 @@
 ---
 slug: the-software-ships
-title: The software ships. The factory compounds.
+title: 'What I mean when I say “software factory”'
 summary: What sXs means by an AI software factory—and why the output matters more than a claim about speed.
 publishedAt: '2026-07-26'
 type: Boundary
@@ -28,7 +28,7 @@ all, or an internal capability used to make later work more reliable.
 The important claim is not that AI writes code. The important claim is that each finished build
 leaves the production system more capable than it was before.
 
-## What changed
+## Where the idea came from
 
 sXs began as a way to describe the seam inside an AI system: what software should specify and what a
 model should learn. That seam still matters, but it now describes more than the products.
@@ -49,7 +49,7 @@ A verification result can be inspected. A release can be used. A capability can 
 
 That artifact trail is what separates a factory from a story about productivity.
 
-## Why it matters
+## Why the production system matters
 
 Software production has always involved reusable knowledge, but much of that knowledge traditionally
 lives in the memory of individual engineers or in conventions that are difficult to transfer.
@@ -69,7 +69,7 @@ system.
 What can compound are the ways the factory frames decisions, directs model work, checks output, and
 captures reusable capability.
 
-## What is explicit
+## The promises a product has to keep
 
 The explicit side begins with the promises the product must keep:
 
@@ -83,7 +83,7 @@ The explicit side begins with the promises the product must keep:
 Those promises become specifications, decision records, schemas, test cases, build gates, and
 release artifacts. They remain readable by the people accountable for the product.
 
-## Where models contribute
+## Where models fit
 
 Models are useful where synthesis creates leverage: exploring a design space, implementing a
 bounded change, transforming repetitive structures, tracing relationships across a repository, or
@@ -94,7 +94,7 @@ The model is not the owner of the product. It is a participant in the production
 That distinction matters because a plausible change is not the same as an accepted change. The
 factory keeps responsibility outside the model even when a model performs substantial work.
 
-## How the result is verified
+## How a release gets checked
 
 Verification follows the shape of the product. It may include builds, type checks, unit tests,
 evaluation suites, security boundaries, accessibility review, direct interface inspection, or
@@ -109,7 +109,7 @@ behavior. ADR Power exposes its workflow and invariants as a readable capability
 None of these artifacts proves everything. Each makes a consequential part of the system
 inspectable.
 
-## What compounds
+## What actually compounds
 
 Compounding is deliberately narrower than “we learned something.”
 

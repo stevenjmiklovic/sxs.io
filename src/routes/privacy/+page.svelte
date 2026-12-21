@@ -13,7 +13,7 @@
 
 <PageIntro
 	eyebrow="Legal"
-	title="Privacy Policy."
+	title="Privacy Policy"
 	description={`Effective ${effectiveDate}. Cool vibes only — here's the plain-language version of what we do (and mostly don't do) with your data.`}
 />
 

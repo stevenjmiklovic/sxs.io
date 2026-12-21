@@ -18,7 +18,7 @@ const responses: Record<string, [string, string]> = {
 		BLUE
 	],
 	about: [
-		`\nSYMBOLIC × SUBSYMBOLIC\n────────────────────────────────────────\nsXs is an AI software factory. We build products,\nreusable capabilities, and selected client software.\n\nThe software ships. The factory compounds.\n`,
+		`\nSYMBOLIC × SUBSYMBOLIC\n────────────────────────────────────────\nsXs is an AI software factory. We build products,\nreusable capabilities, and selected client software.\n\nI build software. The useful parts stick around.\n`,
 		GREEN
 	],
 	factory: [
@@ -38,18 +38,18 @@ const responses: Record<string, [string, string]> = {
 		GREEN
 	],
 	work: [
-		`\nWORK WITH THE FACTORY\n────────────────────────────────────────\n01  Commission a Build\n02  Adapt a Capability\n03  Factory Partnership\n04  Decision Review\n\nhttps://sxs.io/work\n`,
+		`\nWORK WITH THE FACTORY\n────────────────────────────────────────\n01  Build a product or system\n02  Adapt an existing capability\n03  Ongoing product work\n04  Review a technical decision\n\nhttps://sxs.io/work\n`,
 		BLUE
 	],
 	contact: [
-		`\nDIRECT CONTACT\n────────────────────────────────────────\ngithub@sxs.io\nhttps://sxs.io/work\n\nStart with the product and the constraint.\n`,
+		`\nDIRECT CONTACT\n────────────────────────────────────────\ngithub@sxs.io\nhttps://sxs.io/work\n\nTell me what you're building and where it's stuck.\n`,
 		GREEN
 	]
 };
 
 export function initSXSConsole(): void {
 	console.log('%c\ns × s  /  AI SOFTWARE FACTORY\nType help() to inspect the factory.\n', BLUE);
-	console.log('%cSoftware that ships. A factory that compounds.', DIM);
+	console.log('%cI build software. The useful parts stick around.', DIM);
 
 	const commands: Record<string, CommandFn> = {};
 
