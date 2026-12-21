@@ -1,7 +1,7 @@
 ---
 slug: 'factory-thesis'
-title: 'The Factory Thesis'
-subtitle: 'Specification, verification, and retained capability as the determinants of what an AI-native production system can ship'
+title: 'The factory thesis'
+subtitle: 'How specification, verification, and reuse shape what a small team can ship with AI'
 summary: 'Published research on AI-assisted software development does not converge on an effect size. The dispersion is itself the substantive result: it locates the variance in the production system rather than in the model.'
 version: '1.0'
 publishedAt: '2026-09-02'
@@ -21,7 +21,7 @@ A further conclusion follows from the same evidence: the binding constraint on A
 
 ---
 
-## 1. What is being claimed
+## 1. What I'm claiming
 
 The term "AI software factory" is used loosely across the market. This section states the claims precisely, so that the remainder of the paper can be assessed against them.
 
@@ -41,7 +41,7 @@ Sections 2 to 9 argue the first set of claims. Sections 10 and 11 state the cond
 
 ---
 
-## 2. The software factory: lineage and inherited failure modes
+## 2. Where the factory idea came from, and how it tends to fail
 
 The software factory is not a new concept, and its documented history is largely one of abandonment. That history bears directly on the term's use here, and is therefore addressed before the operating model is described.
 
@@ -61,11 +61,11 @@ The distinction is not merely terminological. Section 8 argues that it is also w
 
 ---
 
-## 3. The empirical record: reported effect sizes do not converge
+## 3. The studies don't agree on an effect size
 
 If AI-assisted development produced a stable effect size, the strongest production system would be the one with the best model access, and no further argument would be required. The published literature does not support that premise.
 
-### 3.1 Trials reporting positive effects
+### 3.1 Studies that found speedups
 
 Peng, Kalliamvakou, Cihon, and Demirer ran a controlled experiment in which 95 programmers recruited through Upwork implemented an HTTP server in JavaScript against a fixed twelve-check test suite. The group with GitHub Copilot finished 55.8% faster (71 minutes against 161), with a 95% confidence interval of 21% to 89% and p = 0.0017 \[6].
 
@@ -73,7 +73,7 @@ The result is methodologically sound, and it is also frequently generalised beyo
 
 Paradis and colleagues at Google ran an enterprise-based randomised controlled trial with 96 full-time engineers on a complex, enterprise-grade task: roughly 21% faster, 96 minutes against 114. The authors report a wide confidence interval and explicitly invite caution about generalising beyond their tooling and the summer of 2024 \[7].
 
-### 3.2 A trial reporting a negative effect, and its subsequent correction
+### 3.2 The negative result, and the later correction
 
 METR studied 16 experienced open-source developers completing 246 tasks in mature repositories they had worked on for an average of five years, using the early-2025 frontier tooling of Cursor Pro with Claude 3.5/3.7 Sonnet. Allowing AI increased completion time by 19%. The more notable result is the accompanying perception gap: participants forecast a 24% reduction beforehand and still estimated a 20% reduction after completing the work, while domain experts had predicted improvements of approximately 38 to 39% \[8].
 
@@ -81,7 +81,7 @@ The study is widely cited, and should be read together with its successor. In Fe
 
 The defensible summary is therefore not that AI slows developers down, but that task-level measurement of the effect is currently unreliable, a limitation stated by the researchers conducting the most rigorous work on it. Citing the 19% figure as a current finding, in either direction, treats a superseded estimate as settled.
 
-### 3.3 Organisational-level measurement
+### 3.3 What happened at the team level
 
 Individual task time is in any case not the decisive unit of analysis, since software is delivered by organisations rather than by individuals.
 
@@ -89,7 +89,7 @@ DORA's 2024 report found that AI adoption raised individual productivity, flow, 
 
 Faros AI's telemetry analysis across more than 10,000 developers and 1,255 teams found the same shape from a different direction: high-AI-adoption teams completed 21% more tasks and merged 98% more pull requests, while pull request review time rose 91% and PR size grew 154%, with no measurable improvement in organisational DORA metrics \[12]. Their 2026 follow-up reports the pattern intensifying: larger changes, roughly five times the median review time, and materially more incidents per pull request \[13].
 
-### 3.4 Interpretation of the dispersion
+### 3.4 Why the results vary so much
 
 Taken together, the reported effects span −19% to +56% at the task level, while organisational measurement shows a consistent pattern in which individual output rises and delivery outcomes remain flat or degrade in stability.
 
@@ -104,7 +104,7 @@ sXs reached the same structural conclusion from practice, and it constitutes the
 
 ---
 
-## 4. The limits of generation as a source of advantage
+## 4. Why generation is not the advantage
 
 Frederick Brooks distinguished the _essential_ difficulty of software, meaning the construction of the conceptual structure of the system, from the _accidental_ difficulty of expressing that structure in a language and fitting it to a machine. His argument was arithmetic: unless accidental tasks consume more than nine-tenths of total effort, eliminating them entirely cannot yield an order-of-magnitude improvement \[15].
 
@@ -116,7 +116,7 @@ This is the reason sXs publishes no productivity multiplier. The arithmetic does
 
 ---
 
-## 5. Specify: specification as a precondition for verification
+## 5. Specify: you need something to check against
 
 If specification discipline is the binding constraint \[14], the mechanism by which it operates warrants statement, since specification is readily mistaken for administrative overhead.
 
@@ -128,11 +128,11 @@ Consequential decisions need the same treatment over a longer horizon. Architect
 
 ---
 
-## 6. Verify: relocation of the binding constraint
+## 6. Verify: checking becomes the bottleneck
 
 This section sets out the verification argument, which carries the greater part of the operating model's practical weight.
 
-### 6.1 Evidence of relocation
+### 6.1 The bottleneck has moved
 
 The cost of generating a change has fallen substantially. The cost of establishing that a change is correct has not.
 
@@ -140,7 +140,7 @@ The consequence is a relocation of the binding constraint. Adding capacity upstr
 
 A production system that scales generation without scaling verification does not produce software more quickly. It produces unverified work in progress more quickly.
 
-### 6.2 The limits of human review
+### 6.2 Review doesn't scale by itself
 
 Two findings bear on this directly.
 
@@ -150,7 +150,7 @@ The 2025 Stack Overflow developer survey corroborates this from practitioner exp
 
 Structural quality indicators point in the same direction. GitClear's analysis of 211 million changed lines between 2021 and 2025 found moved or refactored code declining from approximately 25% of changes to under 10%, while duplicated code rose from approximately 8% to 18%. Its 2026 report records duplication up 81%, refactoring down 70%, error-masking constructs up 47%, and two-week churn up 15% \[21]\[22]. These are maintainability costs that accrue incrementally and are not visible to any single review.
 
-### 6.3 Design consequences
+### 6.3 What this changes in the production system
 
 Increasing reviewer headcount does not resolve this. Review capacity cannot scale with generation capacity, and each additional change would receive less attention rather than more. The available response is to change what human attention is spent on.
 
@@ -163,7 +163,7 @@ Datalinks is the clearest instance of this discipline within the sXs portfolio. 
 
 ---
 
-## 7. Ship: operability as the completion criterion
+## 7. Ship: done means someone can run it
 
 DORA's stability finding warrants separation from its throughput finding, since the two have different causes. Throughput turned positive by 2025 as teams established where the tools were useful; stability did not \[11]. Stability is measured by what occurs _after_ a change reaches users, through change failure rate and recovery time.
 
@@ -171,7 +171,7 @@ This is a property of shipping discipline rather than of coding. It is the reaso
 
 ---
 
-## 8. Compound: retained capability as the durable asset
+## 8. Compound: keep what the next build can use
 
 The compounding claim is the most commercially significant element of the thesis and the most difficult to evidence. Two established lines of work identify the mechanism.
 
@@ -185,7 +185,7 @@ The same reasoning accounts for the Factory Ledger being deliberately small. A c
 
 ---
 
-## 9. The symbolic and subsymbolic seam: placement of human judgment
+## 9. Where human judgment belongs
 
 The symbolic × subsymbolic seam is a production decision concerning which parts of the work carry explicit structure and which are left to learned synthesis. Section 6.3 states its verification logic. A separate and older consideration determines why its position cannot be allowed to drift.
 
@@ -197,7 +197,7 @@ The design conclusion is that judgment cannot be whatever remains after automati
 
 ---
 
-## 10. Falsification criteria
+## 10. What would prove this wrong
 
 A claim that admits no disconfirming observation is not testable. Each element of the thesis is therefore paired below with an observation that would falsify it and with the indicator where that observation would appear.
 
@@ -214,7 +214,7 @@ Two standing commitments follow. No claim regarding speed, quality, or autonomy 
 
 ---
 
-## 11. Limits and open questions
+## 11. What remains unresolved
 
 The following limitations qualify the argument above and are stated as part of it.
 
@@ -232,7 +232,7 @@ The following limitations qualify the argument above and are stated as part of i
 
 ---
 
-## 12. Conclusion
+## 12. The short version
 
 The evidence does not support the claim that AI makes software development uniformly faster, nor the claim that it makes it worse. It supports a narrower conclusion: the effect is strongly conditional, and the conditions are properties of the production system rather than of the model.
 

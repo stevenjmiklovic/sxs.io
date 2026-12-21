@@ -6,14 +6,14 @@
 </script>
 
 <Seo
-	title="Factory Notes"
-	description="Release-driven notes on sXs builds, capabilities, boundaries, verification, and confirmed reuse."
+	title="Notes"
+	description="Notes from sXs builds, capability work, verification, and reuse. Written after the work, not before it."
 	path="/notes"
 />
 
 <PageIntro
-	eyebrow="Release-driven publication"
-	title="Notes from work that exists."
+	eyebrow="Written after the fact"
+	title="Notes from work that's already happened."
 	description="Factory Notes appear when a build, capability, or verification decision produces evidence worth inspecting—not to satisfy a publishing calendar."
 />
 
@@ -22,7 +22,7 @@
 		<header class="note-index__header">
 			<div>
 				<p>Current ledger</p>
-				<h2 id="note-index-title">{factoryNotes.length} launch notes</h2>
+				<h2 id="note-index-title">{factoryNotes.length} notes so far</h2>
 			</div>
 			<div class="note-types" aria-label="Factory Note types">
 				<span>Build</span>
@@ -44,7 +44,7 @@
 <section class="section publication-rule">
 	<div class="container publication-rule__inner">
 		<p>Publication rule</p>
-		<h2>A note begins with a material change.</h2>
+		<h2>A note starts with a real change.</h2>
 		<div>
 			<p>
 				A major release, a capability reused on a second build, a verification lesson that changes

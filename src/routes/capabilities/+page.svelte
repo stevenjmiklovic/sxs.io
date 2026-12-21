@@ -12,8 +12,8 @@
 />
 
 <PageIntro
-	eyebrow="Factory infrastructure"
-	title="Capability is what the factory keeps."
+	eyebrow="Reusable parts"
+	title="What I keep from each build."
 	description="Reusable knowledge and production systems reduce repeated setup, preserve consequential decisions, and give the next build a stronger starting point."
 />
 
@@ -21,8 +21,8 @@
 	<div class="container">
 		<header class="capability-map__header">
 			<div>
-				<p>Capability index</p>
-				<h2 id="capability-index-title">Source → validate → adapt → reuse</h2>
+				<p>How reuse works</p>
+				<h2 id="capability-index-title">How a capability gets reused</h2>
 			</div>
 			<p>
 				Each entry names the problem it solves, its current maintenance state, and the evidence
@@ -42,7 +42,7 @@
 	<div class="container reuse__inner">
 		<div>
 			<p>Confirmed reuse</p>
-			<h2 id="reuse-title">The capability becomes real on its second build.</h2>
+			<h2 id="reuse-title">The second build is the real test.</h2>
 		</div>
 		<div class="reuse__examples">
 			<article>

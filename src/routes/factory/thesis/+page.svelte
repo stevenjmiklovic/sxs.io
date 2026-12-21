@@ -23,7 +23,7 @@
 	<header class="thesis-header">
 		<div class="container thesis-header__inner">
 			<div class="thesis-header__meta">
-				<a href="/factory">The Factory</a>
+				<a href="/factory">How the factory works</a>
 				<span>Whitepaper</span>
 				<span>v{factoryThesis.version}</span>
 				<time datetime={factoryThesis.publishedAt}>{formatDate(factoryThesis.publishedAt)}</time>
@@ -61,7 +61,7 @@
 	<footer class="thesis-footer">
 		<div class="container thesis-footer__inner">
 			<p>Falsification criteria for each claim are stated in section 10.</p>
-			<a href="/factory">Return to the production system →</a>
+			<a href="/factory">Back to how the factory works →</a>
 		</div>
 	</footer>
 </article>

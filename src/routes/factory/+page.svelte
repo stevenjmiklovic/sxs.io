@@ -6,22 +6,22 @@
 </script>
 
 <Seo
-	title="The Factory"
+	title="How the factory works"
 	description="How sXs combines explicit specification, model-driven production, verification, and accountable human judgment."
 	path="/factory"
 />
 
 <PageIntro
-	eyebrow="Production system"
-	title="Build systems that build systems."
+	eyebrow="How the work gets built"
+	title="How I build software without starting from scratch."
 	description="The sXs factory turns intent into operable software, then retains the capabilities that make the next build stronger."
 />
 
 <section class="section factory-definition" aria-labelledby="definition-title">
 	<div class="container factory-definition__grid">
 		<div>
-			<p>Definition</p>
-			<h2 id="definition-title">A factory is a real operating model, not a speed metaphor.</h2>
+			<p>The short version</p>
+			<h2 id="definition-title">What I mean by a software factory</h2>
 		</div>
 		<div class="factory-definition__copy">
 			<p>
@@ -43,7 +43,7 @@
 <section class="section factory-loop-section" aria-labelledby="loop-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">The production rail</p>
+			<p class="section-heading__eyebrow">The working loop</p>
 			<div class="section-heading__content">
 				<h2 id="loop-title">Specify. Generate. Verify. Ship. Compound.</h2>
 				<p>
@@ -61,7 +61,7 @@
 		<div class="seam-field">
 			<div>
 				<p>Symbolic</p>
-				<h3>What the system must preserve.</h3>
+				<h3>What has to stay explicit.</h3>
 				<ul>
 					<li>Specifications and acceptance criteria</li>
 					<li>Types, schemas, and contracts</li>
@@ -72,7 +72,7 @@
 			<span class="seam-mark">s×s</span>
 			<div>
 				<p>Subsymbolic</p>
-				<h3>Where synthesis creates leverage.</h3>
+				<h3>Where models are useful.</h3>
 				<ul>
 					<li>Exploration and alternative generation</li>
 					<li>Bounded implementation work</li>
@@ -83,7 +83,7 @@
 		</div>
 		<div class="seam-copy">
 			<p>symbolic × subsymbolic</p>
-			<h2 id="seam-title">The seam is a production decision.</h2>
+			<h2 id="seam-title">Deciding what belongs on each side.</h2>
 			<p>
 				Human judgment places the boundary, defines the evidence, and owns the release. Stable
 				decisions move into deterministic infrastructure; model judgment stays where interpretation
@@ -96,9 +96,9 @@
 <section class="section section--cobalt evidence-section" aria-labelledby="artifact-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Artifact gallery</p>
+			<p class="section-heading__eyebrow">Public artifacts</p>
 			<div class="section-heading__content">
-				<h2 id="artifact-title">The production trail is inspectable.</h2>
+				<h2 id="artifact-title">Releases, decisions, and tests you can inspect.</h2>
 				<p>
 					These public artifacts expose selected releases, decisions, verification surfaces, and
 					capability contracts. They are evidence, not a claim that every internal detail is public.
@@ -122,9 +122,9 @@
 <section class="section ledger-section" aria-labelledby="ledger-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Factory Ledger</p>
+			<p class="section-heading__eyebrow">Reuse ledger</p>
 			<div class="section-heading__content">
-				<h2 id="ledger-title">Compounding is recorded only when reuse is visible.</h2>
+				<h2 id="ledger-title">Reuse only counts when I can point to it.</h2>
 				<p>
 					The ledger stays deliberately small. A retained capability earns an entry when a later
 					build or production system demonstrably uses it.
@@ -166,20 +166,20 @@
 <section class="section section--dark anti-promises" aria-labelledby="promises-title">
 	<div class="container anti-promises__inner">
 		<div>
-			<p>Anti-promises</p>
-			<h2 id="promises-title">What the factory will not pretend.</h2>
+			<p>The limits</p>
+			<h2 id="promises-title">Claims I won't make.</h2>
 		</div>
 		<ul>
 			<li>
-				<strong>No instant-app claim.</strong>
+				<strong>No instant apps.</strong>
 				<span>Ambitious products still contain decisions, unknowns, and integration work.</span>
 			</li>
 			<li>
-				<strong>No unsupported “10×.”</strong>
+				<strong>No made-up “10×.”</strong>
 				<span>Velocity claims require a defined baseline and evidence from comparable work.</span>
 			</li>
 			<li>
-				<strong>No unaccountable autonomy.</strong>
+				<strong>No autonomous releases.</strong>
 				<span>Consequential boundaries and release decisions retain a named human owner.</span>
 			</li>
 			<li>

@@ -19,7 +19,7 @@ Relevant repository or brief:`);
 	const modes = [
 		{
 			number: '01',
-			name: 'Commission a Build',
+			name: 'Build a product or system',
 			position: 'Primary',
 			description:
 				'A bounded product or critical system with explicit ownership, acceptance criteria, and a release target.',
@@ -31,7 +31,7 @@ Relevant repository or brief:`);
 		},
 		{
 			number: '02',
-			name: 'Adapt a Capability',
+			name: 'Adapt an existing capability',
 			position: 'Primary',
 			description:
 				'Apply or extend existing factory infrastructure inside your product, repository, or agent environment.',
@@ -43,7 +43,7 @@ Relevant repository or brief:`);
 		},
 		{
 			number: '03',
-			name: 'Factory Partnership',
+			name: 'Ongoing product work',
 			position: 'Selective',
 			description:
 				'A longer collaboration for products that benefit from repeated releases and shared production learning.',
@@ -55,7 +55,7 @@ Relevant repository or brief:`);
 		},
 		{
 			number: '04',
-			name: 'Decision Review',
+			name: 'Review a technical decision',
 			position: 'Advisory',
 			description:
 				'A focused product, architecture, or explicit-versus-learned boundary decision when more software is not yet the right output.',
@@ -73,14 +73,14 @@ Relevant repository or brief:`);
 </script>
 
 <Seo
-	title="Work with the factory"
+	title="Work with sXs"
 	description="Commission a product build, adapt an sXs capability, form a factory partnership, or bring a consequential decision."
 	path="/work"
 />
 
 <PageIntro
 	eyebrow="Selected work"
-	title="Bring an outcome the factory can own."
+	title="Bring me a product or system that needs to ship."
 	description="sXs takes on bounded products and critical systems where a small, accountable production system is a genuine advantage."
 />
 
@@ -89,7 +89,7 @@ Relevant repository or brief:`);
 		<header class="modes-header">
 			<div>
 				<p>Working modes</p>
-				<h2 id="modes-title">Build first. Advisory when it is the right output.</h2>
+				<h2 id="modes-title">Usually a build. Sometimes a decision review.</h2>
 			</div>
 			<p>
 				No seat-based staffing and no advice sold by the minute. Scope follows the product outcome,
@@ -120,8 +120,8 @@ Relevant repository or brief:`);
 <section class="section fit-section" aria-labelledby="fit-title">
 	<div class="container fit-section__inner">
 		<div>
-			<p>Good factory fit</p>
-			<h2 id="fit-title">A clear outcome. A real constraint. An accountable release.</h2>
+			<p>Good fit</p>
+			<h2 id="fit-title">When the work is a good fit</h2>
 		</div>
 		<ol>
 			{#each fit as item, index (index)}
@@ -135,7 +135,7 @@ Relevant repository or brief:`);
 	<div class="container brief-section__inner">
 		<div class="brief-copy">
 			<p>First message</p>
-			<h2 id="brief-title">Start with the product and the constraint.</h2>
+			<h2 id="brief-title">Tell me what you're building and where it's stuck.</h2>
 			<p>
 				A short, concrete note is enough. The prefilled email asks for the information needed to
 				decide whether the factory is a fit.

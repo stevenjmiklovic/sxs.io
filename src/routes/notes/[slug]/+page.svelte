@@ -26,7 +26,7 @@
 	<header class="article-header">
 		<div class="container article-header__inner">
 			<div class="article-header__meta">
-				<a href="/notes">Factory Notes</a>
+				<a href="/notes">Notes</a>
 				<span>{data.note.type}</span>
 				<time datetime={data.note.publishedAt}>{formatDate(data.note.publishedAt)}</time>
 			</div>
@@ -69,8 +69,8 @@
 
 	<footer class="article-footer">
 		<div class="container article-footer__inner">
-			<p>The software ships. The factory compounds.</p>
-			<a href="/notes">Return to Factory Notes →</a>
+			<p>I build software. The useful parts stick around.</p>
+			<a href="/notes">Back to notes →</a>
 		</div>
 	</footer>
 </article>

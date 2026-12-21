@@ -25,22 +25,22 @@ Relevant repository or brief:`);
 
 	const workModes = [
 		{
-			name: 'Commission a Build',
+			name: 'Build a product or system',
 			description:
 				'A bounded product or system with explicit ownership, acceptance criteria, and a release target.'
 		},
 		{
-			name: 'Adapt a Capability',
+			name: 'Adapt an existing capability',
 			description:
 				'Apply or extend existing factory infrastructure inside a new product or environment.'
 		},
 		{
-			name: 'Factory Partnership',
+			name: 'Ongoing product work',
 			description:
 				'A longer collaboration for products that benefit from repeated releases and shared learning.'
 		},
 		{
-			name: 'Decision Review',
+			name: 'Review a technical decision',
 			description:
 				'A standalone product or architecture decision with a written artifact. Advisory, when a build is not yet the right move.'
 		}
@@ -58,8 +58,8 @@ Relevant repository or brief:`);
 		<div class="hero__copy">
 			<p class="hero__eyebrow"><span aria-hidden="true"></span> AI software factory</p>
 			<h1 id="hero-title">
-				Software that ships.
-				<strong>A factory that compounds.</strong>
+				I build software.
+				<strong>The useful parts stick around.</strong>
 			</h1>
 			<p class="hero__description">
 				sXs builds products, reusable capabilities, and selected client software through a
@@ -114,7 +114,7 @@ Relevant repository or brief:`);
 <section class="section latest" aria-labelledby="latest-title">
 	<div class="container latest__grid">
 		<div class="latest__label">
-			<p>Latest shipment</p>
+			<p>Latest release</p>
 			<StatusLabel label={latestShipment.status} />
 		</div>
 		<div class="latest__content">
@@ -146,7 +146,7 @@ Relevant repository or brief:`);
 		<header class="section-heading">
 			<p class="section-heading__eyebrow">Products</p>
 			<div class="section-heading__content">
-				<h2 id="products-title">The software is the output.</h2>
+				<h2 id="products-title">What's come out of the factory</h2>
 				<p>
 					No two of these products share a language, a runtime, or an audience. AI may be inside the
 					product—or only inside the production system that made it.
@@ -169,9 +169,9 @@ Relevant repository or brief:`);
 <section class="section" aria-labelledby="capabilities-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Factory capabilities</p>
+			<p class="section-heading__eyebrow">Reusable capabilities</p>
 			<div class="section-heading__content">
-				<h2 id="capabilities-title">Every build should leave the factory stronger.</h2>
+				<h2 id="capabilities-title">Each build leaves something reusable.</h2>
 				<p>
 					Reusable agent knowledge, decision systems, and domain workflows turn repeated learning
 					into infrastructure for the next product.
@@ -194,9 +194,9 @@ Relevant repository or brief:`);
 <section class="section factory-section" aria-labelledby="factory-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Production model</p>
+			<p class="section-heading__eyebrow">How models fit</p>
 			<div class="section-heading__content">
-				<h2 id="factory-title">The model may propose. Evidence decides.</h2>
+				<h2 id="factory-title">Models can propose changes. Tests and review decide what ships.</h2>
 				<p>
 					symbolic × subsymbolic is an operating model: explicit structure where the product must
 					keep a promise, learned synthesis where judgment creates leverage.
@@ -217,7 +217,7 @@ Relevant repository or brief:`);
 		<header class="section-heading">
 			<p class="section-heading__eyebrow">Factory evidence</p>
 			<div class="section-heading__content">
-				<h2 id="evidence-title">Artifacts, not productivity theater.</h2>
+				<h2 id="evidence-title">You can inspect the work.</h2>
 				<p>
 					Releases, architecture decisions, tests, and inspectable capability specifications make
 					the production system legible without inventing a velocity multiplier.
@@ -241,9 +241,9 @@ Relevant repository or brief:`);
 <section class="section section--dark notes-section" aria-labelledby="notes-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Factory Notes</p>
+			<p class="section-heading__eyebrow">Notes</p>
 			<div class="section-heading__content">
-				<h2 id="notes-title">Publish when the work produces evidence.</h2>
+				<h2 id="notes-title">I write when there's something to show.</h2>
 				<p>
 					Release-driven notes on builds, capabilities, boundaries, verification, and the parts of
 					the factory that genuinely compound.
@@ -266,9 +266,9 @@ Relevant repository or brief:`);
 <section class="section work-preview" aria-labelledby="work-title">
 	<div class="container">
 		<header class="section-heading">
-			<p class="section-heading__eyebrow">Work with the factory</p>
+			<p class="section-heading__eyebrow">Working together</p>
 			<div class="section-heading__content">
-				<h2 id="work-title">Bring an outcome the factory can own.</h2>
+				<h2 id="work-title">Bring me a product or system that needs to ship.</h2>
 				<p>
 					Selected builds and partnerships come first. Advisory is available when a clear decision,
 					not more software, is the useful output.
@@ -296,7 +296,7 @@ Relevant repository or brief:`);
 	<div class="container direct-contact__inner">
 		<div>
 			<p>Direct contact</p>
-			<h2 id="contact-title">Start with the product and the constraint.</h2>
+			<h2 id="contact-title">Tell me what you're building and where it's stuck.</h2>
 		</div>
 		<div>
 			<p>

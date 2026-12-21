@@ -13,7 +13,7 @@
 
 <PageIntro
 	eyebrow="Legal"
-	title="Terms of Service."
+	title="Terms of Service"
 	description={`Effective ${effectiveDate}. These terms apply to software published by sXs, including desktop, mobile, and web applications distributed through app stores or direct download.`}
 />
 
