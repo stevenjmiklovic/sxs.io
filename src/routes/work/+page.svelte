@@ -74,7 +74,7 @@ Relevant repository or brief:`);
 
 <Seo
 	title="Work with sXs"
-	description="Commission a product build, adapt an sXs capability, form a factory partnership, or bring a consequential decision."
+	description="Commission a product build, adapt an sXs capability, start an ongoing product collaboration, or bring a consequential decision."
 	path="/work"
 />
 
