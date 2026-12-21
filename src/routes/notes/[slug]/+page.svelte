@@ -1,16 +1,17 @@
 <script lang="ts">
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import { getNoteModule } from '$lib/content/notes';
-	import { getPortfolioItem, type PortfolioItem } from '$lib/data/portfolio';
-	import { formatDate } from '$lib/utils/format';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import { getNoteModule } from '#lib/content/notes';
+	import { getPortfolioItem, type PortfolioItem } from '#lib/data/portfolio';
+	import { formatDate } from '#lib/utils/format';
 
-	export let data;
+	let { data } = $props();
 
-	const noteModule = getNoteModule(data.note.slug);
-	const Content = noteModule?.default;
-	const relatedItems = data.note.related
-		.map((slug: string) => getPortfolioItem(slug))
-		.filter((item: PortfolioItem | undefined): item is PortfolioItem => Boolean(item));
+	const Content = $derived(getNoteModule(data.note.slug)?.default);
+	const relatedItems = $derived(
+		data.note.related
+			.map((slug: string) => getPortfolioItem(slug))
+			.filter((item: PortfolioItem | undefined): item is PortfolioItem => Boolean(item))
+	);
 </script>
 
 <Seo
@@ -39,7 +40,7 @@
 			<aside class="article-rail">
 				<div>
 					<p>Related systems</p>
-					{#each relatedItems as item}
+					{#each relatedItems as item, index (index)}
 						<a
 							href={item.kind === 'product' ? '/products' : '/capabilities'}
 							title={`Find ${item.name} in the ${item.kind} index`}
@@ -50,7 +51,7 @@
 				</div>
 				<div>
 					<p>Artifacts</p>
-					{#each data.note.artifacts as artifact}
+					{#each data.note.artifacts as artifact, index (index)}
 						<a href={artifact.href} target="_blank" rel="noopener noreferrer">
 							{artifact.label} ↗
 						</a>

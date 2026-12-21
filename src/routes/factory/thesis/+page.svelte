@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Seo from '$lib/components/ui/Seo.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
 	import {
 		FactoryThesisContent,
 		factoryThesis,
 		factoryThesisContents
-	} from '$lib/content/whitepapers';
-	import { formatDate } from '$lib/utils/format';
+	} from '#lib/content/whitepapers';
+	import { formatDate } from '#lib/utils/format';
 
 	const sourceHref =
 		'https://github.com/stevenjmiklovic/sxs.io/blob/main/src/lib/content/whitepapers/factory-thesis.md';
@@ -40,7 +40,7 @@
 				<nav>
 					<p>Contents</p>
 					<ol>
-						{#each factoryThesisContents as entry}
+						{#each factoryThesisContents as entry, index (index)}
 							<li><a href={`#${entry.id}`}>{entry.label}</a></li>
 						{/each}
 					</ol>

@@ -1,4 +1,4 @@
-import { capabilities, products } from '$lib/data/portfolio';
+import { capabilities, products } from '#lib/data/portfolio';
 
 // Imported only in the browser from +layout.svelte.
 type CommandFn = () => void;

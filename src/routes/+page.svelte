@@ -1,13 +1,13 @@
 <script lang="ts">
-	import FactoryLoop from '$lib/components/ui/FactoryLoop.svelte';
-	import NoteCard from '$lib/components/ui/NoteCard.svelte';
-	import PortfolioCard from '$lib/components/ui/PortfolioCard.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import StatusLabel from '$lib/components/ui/StatusLabel.svelte';
-	import { factoryNotes } from '$lib/content/notes';
-	import { factoryEvidence } from '$lib/data/factory';
-	import { capabilities, latestShipment, products } from '$lib/data/portfolio';
-	import { formatDate } from '$lib/utils/format';
+	import FactoryLoop from '#lib/components/ui/FactoryLoop.svelte';
+	import NoteCard from '#lib/components/ui/NoteCard.svelte';
+	import PortfolioCard from '#lib/components/ui/PortfolioCard.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import StatusLabel from '#lib/components/ui/StatusLabel.svelte';
+	import { factoryNotes } from '#lib/content/notes';
+	import { factoryEvidence } from '#lib/data/factory';
+	import { capabilities, latestShipment, products } from '#lib/data/portfolio';
+	import { formatDate } from '#lib/utils/format';
 
 	const inquiryBody = encodeURIComponent(`Product or system in one sentence:
 
@@ -105,8 +105,8 @@ Relevant repository or brief:`);
 	</div>
 
 	<div class="container hero__rail">
-		{#each ['Specify', 'Generate', 'Verify', 'Ship', 'Compound'] as stage, index}
-			<span class:last={index === 4}>{stage}</span>
+		{#each ['Specify', 'Generate', 'Verify', 'Ship', 'Compound'] as stage, index (stage)}
+			<span class={{ last: index === 4 }}>{stage}</span>
 		{/each}
 	</div>
 </section>
@@ -132,7 +132,7 @@ Relevant repository or brief:`);
 				<p>What changed</p>
 				<span>{latestShipment.latestRelease.summary}</span>
 				<div>
-					{#each latestShipment.links.slice(0, 2) as link}
+					{#each latestShipment.links.slice(0, 2) as link, index (index)}
 						<a href={link.href} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
 					{/each}
 				</div>
@@ -155,7 +155,7 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="preview-grid">
-			{#each products as product, index}
+			{#each products as product, index (index)}
 				<PortfolioCard item={product} {index} compact />
 			{/each}
 		</div>
@@ -180,7 +180,7 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="preview-grid">
-			{#each capabilities as capability, index}
+			{#each capabilities as capability, index (index)}
 				<PortfolioCard item={capability} {index} compact />
 			{/each}
 		</div>
@@ -226,7 +226,7 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="evidence-grid">
-			{#each factoryEvidence as item}
+			{#each factoryEvidence as item, index (index)}
 				<a href={item.href} target="_blank" rel="noopener noreferrer">
 					<span>{item.type}</span>
 					<h3>{item.title}</h3>
@@ -252,7 +252,7 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="notes-grid">
-			{#each factoryNotes.slice(0, 3) as note, index}
+			{#each factoryNotes.slice(0, 3) as note, index (index)}
 				<NoteCard {note} {index} />
 			{/each}
 		</div>
@@ -277,8 +277,8 @@ Relevant repository or brief:`);
 		</header>
 
 		<div class="work-grid">
-			{#each workModes as mode, index}
-				<article class:secondary={index === 3}>
+			{#each workModes as mode, index (index)}
+				<article class={{ secondary: index === 3 }}>
 					<span>{String(index + 1).padStart(2, '0')}</span>
 					<h3>{mode.name}</h3>
 					<p>{mode.description}</p>

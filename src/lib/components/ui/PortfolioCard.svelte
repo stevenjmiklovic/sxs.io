@@ -1,15 +1,17 @@
 <script lang="ts">
-	import type { PortfolioItem } from '$lib/data/portfolio';
-	import { formatDate } from '$lib/utils/format';
+	import type { PortfolioItem } from '#lib/data/portfolio';
+	import { formatDate } from '#lib/utils/format';
 	import Badge from './Badge.svelte';
 	import StatusLabel from './StatusLabel.svelte';
 
-	export let item: PortfolioItem;
-	export let index: number = 0;
-	export let compact: boolean = false;
+	let {
+		item,
+		index = 0,
+		compact = false
+	}: { item: PortfolioItem; index?: number; compact?: boolean } = $props();
 </script>
 
-<article class:compact class="portfolio-card">
+<article class={['portfolio-card', { compact }]}>
 	<div class="portfolio-card__meta">
 		<span>{String(index + 1).padStart(2, '0')}</span>
 		<span>{item.classification}</span>
@@ -27,9 +29,9 @@
 		<div class="portfolio-card__release">
 			<p>
 				<span>{item.latestRelease.label}</span>
-				<time datetime={item.latestRelease.date}
-					>{formatDate(item.latestRelease.date, 'short')}</time
-				>
+				<time datetime={item.latestRelease.date}>
+					{formatDate(item.latestRelease.date, 'short')}
+				</time>
 			</p>
 			<a href={item.latestRelease.href} target="_blank" rel="noopener noreferrer">
 				{item.latestRelease.summary} <span aria-hidden="true">↗</span>
@@ -51,12 +53,12 @@
 
 	<div class="portfolio-card__footer">
 		<div class="portfolio-card__tags">
-			{#each item.tags as tag}
+			{#each item.tags as tag, index (index)}
 				<Badge label={tag} />
 			{/each}
 		</div>
 		<div class="portfolio-card__links">
-			{#each item.links as link}
+			{#each item.links as link, index (index)}
 				<a href={link.href} target="_blank" rel="noopener noreferrer">
 					{link.label} <span aria-hidden="true">↗</span>
 				</a>

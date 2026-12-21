@@ -1,8 +1,8 @@
 <script lang="ts">
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import PortfolioCard from '$lib/components/ui/PortfolioCard.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import { capabilities } from '$lib/data/portfolio';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import PortfolioCard from '#lib/components/ui/PortfolioCard.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import { capabilities } from '#lib/data/portfolio';
 </script>
 
 <Seo
@@ -31,7 +31,7 @@
 		</header>
 
 		<div class="portfolio-index">
-			{#each capabilities as capability, index}
+			{#each capabilities as capability, index (index)}
 				<PortfolioCard item={capability} {index} />
 			{/each}
 		</div>
@@ -54,8 +54,10 @@
 				<a
 					href="https://github.com/thinkingsage/context-bazaar/tree/main/kanon/knowledge/adr"
 					target="_blank"
-					rel="noopener noreferrer">Inspect artifact ↗</a
+					rel="noopener noreferrer"
 				>
+					Inspect artifact ↗
+				</a>
 			</article>
 			<article>
 				<span>Byron Powers</span>
@@ -66,8 +68,10 @@
 				<a
 					href="https://github.com/thinkingsage/context-bazaar/tree/main/kanon/knowledge/byron-powers"
 					target="_blank"
-					rel="noopener noreferrer">Inspect collection ↗</a
+					rel="noopener noreferrer"
 				>
+					Inspect collection ↗
+				</a>
 			</article>
 		</div>
 	</div>

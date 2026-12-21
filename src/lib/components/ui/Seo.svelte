@@ -1,15 +1,23 @@
 <script lang="ts">
-	export let title: string;
-	export let description: string;
-	export let path: string = '/';
-	export let type: 'website' | 'article' = 'website';
-	export let publishedAt: string | undefined = undefined;
+	let {
+		title,
+		description,
+		path = '/',
+		type = 'website',
+		publishedAt = undefined
+	}: {
+		title: string;
+		description: string;
+		path?: string;
+		type?: 'website' | 'article';
+		publishedAt?: string;
+	} = $props();
 
 	const siteName = 'sXs';
 	const origin = 'https://sxs.io';
-	$: pageTitle = title === siteName ? 'sXs — AI software factory' : `${title} · sXs`;
-	$: canonical = `${origin}${path}`;
-	$: schema =
+	const pageTitle = $derived(title === siteName ? 'sXs — AI software factory' : `${title} · sXs`);
+	const canonical = $derived(`${origin}${path}`);
+	const schema = $derived(
 		type === 'article'
 			? {
 					'@context': 'https://schema.org',
@@ -36,11 +44,14 @@
 								]
 							}
 						: {})
-				};
-	$: jsonLd = `<script type="application/ld+json">${JSON.stringify(schema).replace(
-		/</g,
-		'\\u003c'
-	)}</${'script'}>`;
+				}
+	);
+	const jsonLd = $derived(
+		`<script type="application/ld+json">${JSON.stringify(schema).replace(
+			/</g,
+			'\\u003c'
+		)}</${'script'}>`
+	);
 </script>
 
 <svelte:head>

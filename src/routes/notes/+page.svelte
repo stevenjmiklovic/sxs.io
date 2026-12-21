@@ -1,8 +1,8 @@
 <script lang="ts">
-	import NoteCard from '$lib/components/ui/NoteCard.svelte';
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import { factoryNotes } from '$lib/content/notes';
+	import NoteCard from '#lib/components/ui/NoteCard.svelte';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import { factoryNotes } from '#lib/content/notes';
 </script>
 
 <Seo
@@ -34,7 +34,7 @@
 		</header>
 
 		<div class="notes-grid">
-			{#each factoryNotes as note, index}
+			{#each factoryNotes as note, index (index)}
 				<NoteCard {note} {index} />
 			{/each}
 		</div>

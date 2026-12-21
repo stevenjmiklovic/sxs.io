@@ -1,6 +1,6 @@
 <script lang="ts">
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
 
 	const effectiveDate = 'August 11, 2026';
 </script>

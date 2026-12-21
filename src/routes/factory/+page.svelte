@@ -1,8 +1,8 @@
 <script lang="ts">
-	import FactoryLoop from '$lib/components/ui/FactoryLoop.svelte';
-	import PageIntro from '$lib/components/ui/PageIntro.svelte';
-	import Seo from '$lib/components/ui/Seo.svelte';
-	import { factoryEvidence, factoryLedger } from '$lib/data/factory';
+	import FactoryLoop from '#lib/components/ui/FactoryLoop.svelte';
+	import PageIntro from '#lib/components/ui/PageIntro.svelte';
+	import Seo from '#lib/components/ui/Seo.svelte';
+	import { factoryEvidence, factoryLedger } from '#lib/data/factory';
 </script>
 
 <Seo
@@ -33,9 +33,9 @@
 				way to move from intention to release while retaining the parts of production knowledge that
 				deserve to travel.
 			</p>
-			<a class="text-link" href="/factory/thesis"
-				>Read The Factory Thesis: evidence and falsification criteria →</a
-			>
+			<a class="text-link" href="/factory/thesis">
+				Read The Factory Thesis: evidence and falsification criteria →
+			</a>
 		</div>
 	</div>
 </section>
@@ -107,7 +107,7 @@
 		</header>
 
 		<div class="artifact-grid">
-			{#each factoryEvidence as item, index}
+			{#each factoryEvidence as item, index (index)}
 				<a href={item.href} target="_blank" rel="noopener noreferrer">
 					<span>{String(index + 1).padStart(2, '0')} · {item.type}</span>
 					<h3>{item.title}</h3>
@@ -146,7 +146,7 @@
 					</tr>
 				</thead>
 				<tbody>
-					{#each factoryLedger as entry}
+					{#each factoryLedger as entry, index (index)}
 						<tr>
 							<td>{entry.build}</td>
 							<td>{entry.shipped}</td>
@@ -184,9 +184,9 @@
 			</li>
 			<li>
 				<strong>No reuse for its own sake.</strong>
-				<span
-					>Unlike products are not forced into a shared platform merely to make the ledger longer.</span
-				>
+				<span>
+					Unlike products are not forced into a shared platform merely to make the ledger longer.
+				</span>
 			</li>
 		</ul>
 	</div>

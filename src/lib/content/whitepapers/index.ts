@@ -24,10 +24,10 @@ export interface TocEntry {
  * Section list for the on-page contents.
  *
  * Derived from the document itself rather than maintained by hand, and slugged
- * with the same library rehype-slug uses when it stamps ids onto the rendered
- * headings — so an anchor here cannot drift from its heading. All heading
+ * with the same algorithm mdsvex uses (heading_ids) when it stamps ids onto the rendered
+ * headings, so an anchor here cannot drift from its heading. All heading
  * levels are fed through one slugger instance in document order, exactly as
- * rehype-slug does, so its duplicate-suffix behaviour is reproduced even though
+ * mdsvex does, so its duplicate-suffix behaviour is reproduced even though
  * only top-level sections are returned.
  */
 function deriveTableOfContents(markdown: string): TocEntry[] {
